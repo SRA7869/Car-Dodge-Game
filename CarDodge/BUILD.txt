@@ -1,0 +1,19 @@
+=== Car Dodging Game - Build Instructions ===
+
+Requirements: SFML 2.5+, g++ (C++17)
+
+--- Linux ---
+sudo apt install libsfml-dev
+g++ main.cpp -o CarDodge -lsfml-graphics -lsfml-window -lsfml-system
+./CarDodge
+
+--- Windows (MinGW) ---
+g++ main.cpp -o CarDodge.exe -lsfml-graphics -lsfml-window -lsfml-system
+CarDodge.exe
+
+--- Controls ---
+Arrow Keys / A D  : Move left / right
+ENTER             : Start / Restart
+
+--- Notes ---
+Run the executable from the same folder as the assets/ directory.
